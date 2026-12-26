@@ -69,8 +69,8 @@ FFMPEG_COMMIT=74e4393595cf2b5857f0da925c4e0dd74ea306e5
 SVTAV1_TAG=v4.3.1
 SVTAV1_COMMIT=462771f87694e959cc1d3f9addde23d7015662e3
 # renovate: datasource=github-tags depName=dav1d packageName=videolan/dav1d
-DAV1D_TAG=1.5.5
-DAV1D_COMMIT=6c7bee685677fd997a431302be4fea8ea4017606
+DAV1D_TAG=1.6.0
+DAV1D_COMMIT=fea5342874fecce9020b0580073962b1e4999b15
 # renovate: datasource=github-tags depName=libwebp packageName=webmproject/libwebp
 LIBWEBP_TAG=v1.6.0
 LIBWEBP_COMMIT=4fa21912338357f89e4fd51cf2368325b59e9bd9
